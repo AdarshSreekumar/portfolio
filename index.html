@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- font awsome cdn-- then cdnjs-- the copy link tag- the paste to head -->
+
+    <!-- link google fonts -->
+     <!-- go to google font and get font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Bungee&family=Goldman:wght@400;700&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- animate css= first copy the class name and then copy the style name from there and add in the class -->
+     <!-- and only apply in block elemnts -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!-- Aos cdn link -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Aoc cdn script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- In Aos we add style for scroll and first copy cdn link and script and paste to head and then script to outside body then copy the style class and added to the block element for eg. div -->
+
+
+</head>
+<body>
+    <div id="container">
+        <!-- navgation bar -->
+         <nav>
+            <!-- nav to allow mutiple content -->
+             <!-- logo -->
+            <img src="./images/10258833.jpg" alt="logo" class="logo">
+             <!-- link -->
+
+             <ul>
+                <li class="list-items">
+                    <a class="links" href="#home">HOME</a>
+                </li>
+                <li class="list-items">
+                    <a class="links" href="#about">ABOUT</a>
+                </li>
+                <li class="list-items">
+                    <a class="links" href="#skill">SKILLS</a>
+                </li>
+                <li class="list-items">
+                    <a class="links" href="#contact">CONTACT</a>
+                </li>
+             </ul>
+         </nav>
+
+        <!-- home -->
+         <!-- section is a container tag to allow mutiple content -->
+         <section id="home">
+            <div class="homeContent">
+                <h1 class="animate__animated animate__swing" id="userName">I'm Ana <span id="lname">Steel</span></h1>
+                <p id="userDetails">
+                    This is my official portfolio website ti describe all<br>
+                    Details and work experience in web download
+                </p>
+                <a id="download" href="./SQL_Joins_Interview_Questions.pdf" download="">Download CV</a>
+
+            </div>
+
+            <div class="homeImages">
+                <img class="group1" id="shape" src="./images/WhatsApp_Image_2025-08-03_at_1.34.42_AM-removebg-preview.png">
+                <img class="group1" id="girl" src="./images/WhatsApp_Image_2025-08-03_at_1.33.41_AM-removebg-preview.png">
+            </div>
+
+         </section>
+        <!-- About -->
+         <section id="about">
+            <div class="sectionHead">
+                <h2 class="mainHead">About Me</h2>
+                <span class="subHead">Introduction</span>
+
+            </div>
+            <div class="aboutBody">
+                <div data-aos="fade-right" class="aboutImg">
+                    <img src="./images/small-business-website.png" alt="about">
+
+                </div>
+                <div class="aboutContent">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corrupti quod consectetur quae, magnam atque tempore qui suscipit. Sed, itaque? Neque magni minus excepturi explicabo laudantium ullam eos dolores accusamus culpa?</p>
+
+                    <div class="information">
+                        <div class="infoBox">
+                            <i class="fa-solid fa-user"></i>
+                            <span>Ana Steel</span>
+                        </div>
+
+                        <div class="information">
+                            <div class="infoBox">
+                                <i class="fa-solid fa-phone"></i>
+                            <span>8078085653</span>
+                        </div>
+
+                        <div class="information">
+                            <div class="infoBox">
+                                <i class="fa-solid fa-envelope"></i>
+                            <span>anasteel@gmail.com</span>
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+         </section>
+        <!-- Skill -->
+         <section id="skill">
+            <div class="sectionHead">
+                <h2 class="mainHead">Skills</h2>
+                <span class="subHead">My Skills</span>
+
+            </div>
+
+            <div class="skillContent">
+                <div class="progressBars">
+                    <!-- HTML progress -->
+                     <div class="bars">
+                        <h3 class="barHead">HTML</h3>
+                        <span class="barPercent">92%</span>
+                        <div class="baseBar"></div>
+                        <div class="htmlBar baseBar"></div>
+                       
+
+                     </div>
+                    <!-- css progress -->
+                     <div class="bars">
+                        <h3 class="barHead">CSS</h3>
+                        <span class="barPercent">85%</span>
+                        <div class="baseBar"></div>
+                        <div class="cssBar baseBar"></div>
+                       
+
+                     </div>
+                    <!-- JS progress -->
+                     <div class="bars">
+                        <h3 class="barHead">JS</h3>
+                        <span class="barPercent">88%</span>
+                        <div class="baseBar"></div>
+                        <div class="jsBar baseBar"></div>
+                       
+
+                     </div>
+                    <!-- React progress -->
+                     <div class="bars">
+                        <h3 class="barHead">REACT</h3>
+                        <span class="barPercent">82%</span>
+                        <div class="baseBar"></div>
+                        <div class="reactBar baseBar"></div>
+                       
+
+                     </div>
+
+                </div>
+                <div class="skillImage">
+                    <img id="mySkillImg" src="./images/small-business-website.png" alt="skillimage">
+                </div>
+
+            </div>
+
+         </section>
+        <!-- contact -->
+         <section id="contact">
+            <div class="sectionHead">
+                <h2 class="mainHead">Contacts</h2>
+                <span class="subHead">My Contacts</span>
+
+            </div>
+
+            <div class="iconCollection">
+                <!-- linkedin -->
+                 <div class="icon">
+                    <a href="https://www.linkedin.com/in/adarsh-s-kumar-252966314" target="_blank"> <i class="fa-brands fa-linkedin-in brands"></i></a>
+                 </div>
+                <!-- Github -->
+                 <div class="icon">
+                    <a href="https://www.linkedin.com/in/adarsh-s-kumar-252966314" target="_blank"> <i class="fa-brands fa-github brands"></i></a>
+                 </div>
+                <!-- twitter -->
+                 <div class="icon">
+                    <a href="https://www.linkedin.com/in/adarsh-s-kumar-252966314" target="_blank"> <i class="fa-brands fa-twitter brands"></i></a>
+                 </div>
+                <!-- facebook -->
+                 <div class="icon">
+                    <a href="https://www.linkedin.com/in/adarsh-s-kumar-252966314" target="_blank"> <i class="fa-brands fa-facebook brands"></i></a>
+                 </div>
+                <!-- wtsapp -->
+                 <div class="icon">
+                    <a href="https://www.linkedin.com/in/adarsh-s-kumar-252966314" target="_blank"> <i class="fa-brands fa-whatsapp brands"></i></a>
+                 </div>
+
+            </div>
+         </section>
+
+         <!-- footer -->
+          <footer>
+            <p id="copyright">&copy; My portfolio Website - July 2025, All Rights reserve to &reg;  Ana Steel</p>
+            <div class="icon upArrow">
+                <a href="#container" > <i class="fa-solid fa-angle-up brands"></i></a>
+            </div>
+          </footer>
+
+    </div>
+</body>
+<script>
+  AOS.init();
+</script>
+</html>
